@@ -26,7 +26,7 @@ npx ts-node src/main.ts \
   -r                                  # to interpret instead of compiling
 ```
 
-### LLVM installation (Ubuntu only)
+### LLVM installation (Ubuntu instructions only)
 
 ```bash
 #install llvm by installation script
