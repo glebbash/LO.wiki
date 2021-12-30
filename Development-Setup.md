@@ -40,7 +40,7 @@ sudo apt-get install cmake
 
 Note: CMake 3.17+ is required. You can follow [this](https://askubuntu.com/questions/355565/how-do-i-install-the-latest-version-of-cmake-from-the-command-line) to update.
 
-Note installation may fail with
+Note: installation may fail with
 ```
 Target "llvm-bindings" links to target "ZLIB::ZLIB" but the target was not found.
 ```
