@@ -1,24 +1,28 @@
-Defining external functions:
+## Defining external functions
 ```clj
 (llvm/extern-fn puts (&i8) i32)
 ```
 
-Defining functions:
+## Defining functions
 ```clj
-(llvm/fn main () i32
+(llvm/fn function-name () i32
   (i32 0)
 )
 ```
 
-Calling functions:
+Note: there is no `return` keyword (yet?), last value is returned automatically.
+
+## Calling functions
 ```clj
 (puts "Hello World!")
 ```
 
-Setting target triple(optional):
+## Setting target triple(optional)
 ```clj
 (llvm/target-triple "x86_64-pc-linux-gnu")
 ```
+
+## Hello World!
 
 Combining all of that it is possible to create a hello world program:
 ```clj
