@@ -4,4 +4,4 @@ Welcome to the lole-lisp wiki!
 
 [[Development Setup]]
 
-[[Dev Log]]
+[[DevLog]]
