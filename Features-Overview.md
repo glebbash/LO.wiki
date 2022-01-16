@@ -1,11 +1,11 @@
 ## Defining external functions
 ```clj
-(llvm/extern-fn puts (&i8) i32)
+(external-fn puts (&i8) i32)
 ```
 
 ## Defining functions
 ```clj
-(llvm/fn function-name () i32
+(fn function-name () i32
   (i32 0)
 )
 ```
@@ -30,9 +30,9 @@ Combining all of that it is possible to create a hello world program:
 
 (llvm/target-triple "x86_64-pc-linux-gnu") ; optional
 
-(llvm/extern-fn puts (&i8) i32)
+(external-fn puts (&i8) i32)
 
-(llvm/fn main () i32
+(fn main () i32
   (puts "Hello World!")
   (i32 0)
 )
