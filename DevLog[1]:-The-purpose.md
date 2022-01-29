@@ -1,6 +1,6 @@
 ## What TF Am I Doing?
 
-It the previous DevLog I wrote about switching to Scala from TypeScript because of performance issues. This time I though it would be better to start with explaining what I am trying to do.
+In the previous DevLog I wrote about switching to Scala from TypeScript because of performance issues. This time I though it would be better to start with explaining what I am trying to do.
 
 ### 💡 The Idea
 
