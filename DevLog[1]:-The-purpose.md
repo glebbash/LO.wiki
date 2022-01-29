@@ -58,7 +58,7 @@ It is now possible to duplicate [C program for compiling hello-world](https://gi
 
 The source to can the `hello-world-compiler.lole` be can be found [here](https://github.com/glebbash/lole-lisp/blob/main/examples/hello-world-compiler.lole).
 
-## How did I do that?
+## 🤷‍♂️ How did I do that?
 
 Wow. That's a lot of words. If only it was that easy writing essays in school...
 
