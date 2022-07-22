@@ -76,7 +76,7 @@ Better but not quite that good. Apparently WASM doesn't have a builtin `malloc` 
 
 I tried to search for some already created modules for WASM that implemented some kind of allocator but without any luck.
 
-I definitely want a WASM target now, but I am too lazy to build everything myself. I even considered creating a dummy allocator which will be able to only `malloc` and not `free` by just adding items to the memory and keeping keeping track of index. But that wouldn't really work long-term.
+I definitely want a WASM target now, but I am too lazy to build everything myself. I even considered creating a dummy allocator which will be able to only `malloc` and not `free` by just adding items to the memory and keeping track of the index. But that wouldn't really work long-term.
 
 And that's where I recalled that LLVM has a WASM target...
 
