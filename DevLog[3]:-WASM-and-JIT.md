@@ -131,8 +131,10 @@ Boom!
 
 A real boom this time. Everything just worked. Function successfully compiled and I was finally able to calculate the sum of 34 and 35.
 
-## deno-ffigen
+## ❓ A new sub-project
 
-TODO: write this section tomorrow as it is already 00:00.
+After messing with LLVM-C bindings, I accidentally created a sub-project that might actually become useful (and maybe popular).
+
+Too bad you can't like and subscribe, because the next part will be all about it, stay tuned. 
 
 `TODO: insert patented "see you in the next one" phrase`
